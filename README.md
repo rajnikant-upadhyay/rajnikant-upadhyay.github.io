@@ -2,7 +2,7 @@
 
 Personal academic website of **Rajnikant Upadhyay**, Post-Doctoral Fellow, Department of Materials Science and Engineering, IIT Kanpur.
 
-**Research:** topological materials and altermagnets (first-principles DFT with spin–orbit coupling, Wannier models); frustrated pyrochlore magnets; metal–organic frameworks.
+**Research:** topological materials (first-principles DFT with spin–orbit coupling, Wannier models); frustrated pyrochlore magnets; metal–organic frameworks.
 
 ## Contents
 - `index.html` — the website (single static page, no dependencies)
