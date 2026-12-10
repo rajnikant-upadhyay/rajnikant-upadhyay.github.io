@@ -9,4 +9,4 @@ Personal academic website of **Rajnikant Upadhyay**, Post-Doctoral Fellow, Depar
 - `CV_Rajnikant_Upadhyay.pdf` — curriculum vitae
 
 ## Links
-[Google Scholar](https://scholar.google.com/scholar?q=rajnikant+upadhyay) · [ORCID](https://orcid.org/0000-0002-0921-203X) · [LinkedIn](https://www.linkedin.com/in/rajnikant-upadhyay-7780561b6/)
+[Google Scholar](https://scholar.google.com/citations?user=DovMosAAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0921-203X) · [LinkedIn](https://www.linkedin.com/in/rajnikant-upadhyay-7780561b6/)
